@@ -5,7 +5,7 @@ Welcome to the Climb-Obc-Hardwaretest wiki!
 | Revision | Unit Name | Located at/with | 
 | --------- |----------|-----------------|
 |EM1      | PRIMA?   | @ASI |
-|EM1      | [SECUNDA]()  | @RobertK66 |
+|EM1      | [SECUNDA](https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/wiki/EM1-Unit-'SECUNDA')  | @RobertK66 |
 |EM1      | ?        | @ASI |
 |EM1      | ?        | @ASI |
 
