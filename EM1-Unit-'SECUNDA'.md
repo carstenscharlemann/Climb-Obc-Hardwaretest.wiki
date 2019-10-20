@@ -4,7 +4,7 @@ Unit Name: 'SECUNDA'
 ### Issues with EM1 Design
 *  
 
-### Current Issues ( This Unit only ) 
+### Current Issues ( this unit only ) 
 * Watchdog Switch broken. (Its stuck in its 'disabled' position - so no Watchdog resets are triggered at all)
 
 
