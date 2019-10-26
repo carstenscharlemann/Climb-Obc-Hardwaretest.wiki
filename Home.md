@@ -11,5 +11,3 @@ Welcome to the Climb-Obc-Hardwaretest wiki!
 
 Detailed overview of things to be checked during initial operation of an OBC:
 
-
-[SECUNDA] 
