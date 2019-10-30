@@ -1,1 +1,8 @@
-dfswfasf
+The CD refers to CMSID-DAP. The board is/was delivered by [NXP semiconductors](https://www.nxp.com/) but was designed from [Embedded Artists](https://www.embeddedartists.com/)
+
+
+We have 2 versions of this board called
+- LPCXpresso 1769 with CMSID-DAP rev D1 (c) 2016 
+- LPCXpresso 1769 with CMSID-DAP rev D2 (c) 2017 
+
+Here you can find the Schematics ov [Version D1](https://www.embeddedartists.com/wp-content/uploads/2018/06/LPCXpresso1769_CD_revD1.pdf)
