@@ -6,3 +6,14 @@ The first steps are explained how to start with the MCUX software and the Debug-
 * Get URI by:  https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/ - click Clone or Download (green button) - click copy option
 * Insert URI in MCUX (Next) - Select branches (Next) - Browse to workspace (Next) - use default option (Import existing Eclipse projects) (Next)
 
+**Work with debug board**
+* Plug-in USB connection to board
+* Press Debug while project is marked 
+* Hardware will be detected (pop-up: probes discovered; connected to target LPC1769 (LPC11U3x CMSIS-DAPv1.0.7) press OK
+* In the toolbar press "Resume All Debug sessions" (F8) -> SW is running and LED starts to blink
+* Stop with "Terminate All Debug sessions" -> SW continues to run just on board
+* Change something (e.g. in main.c -> void MainMain() change iterator and LED blinking frequency). Press debug again and Resume and crosscheck LED frequency
+
+**
+
+ 
