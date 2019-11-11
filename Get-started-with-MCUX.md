@@ -14,6 +14,8 @@ The first steps are explained how to start with the MCUX software and the Debug-
 * Stop with "Terminate All Debug sessions" -> SW continues to run just on board
 * Change something (e.g. in main.c -> void MainMain() change iterator and LED blinking frequency). Press debug again and Resume and crosscheck LED frequency
 
+* More information at https://github.com/carstenscharlemann/Climb-Obc-Sandbox/blob/master/mddocs/HowTos/SetupMcuxpresso.md
+
 **
 
  
