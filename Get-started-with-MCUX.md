@@ -16,10 +16,10 @@ The first steps are explained how to start with the MCUX software and the Debug-
 
 More information at https://github.com/carstenscharlemann/Climb-Obc-Sandbox/blob/master/mddocs/HowTos/SetupMcuxpresso.md
 
-** Tamplate for programming **
+**Tamplate for programming**
 A commented code of the general structure can be found under src -> mod -> thr -> thruster.c and thruster.h
 
-** Create personal branch (Network Graph)**
+**Create personal branch (Network Graph)**
 * Rightclick project (e.g. HardwareTest) -> Team -> Comit
 * Window (Git Staging) appears with: Unstaged Changes; Staged Changes; Commit Massage
 * Option Author and Comitter should be filled with ID
