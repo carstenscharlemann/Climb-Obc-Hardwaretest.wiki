@@ -18,12 +18,17 @@ More information at https://github.com/carstenscharlemann/Climb-Obc-Sandbox/blob
 
 **Tamplate for programming**
 A commented code of the general structure can be found under src -> mod -> thr -> thruster.c and thruster.h
+* e.g. include code from outside with <> and self written code with "" and global varibels with relative paths
+* e.g. Put functions to be used published by other codes into .h file (to be included...)
+* Switch boards by in and outcommanding Variables in Global Header File (LPCX [debug board] OBC [OBC board])
 
 **Create personal branch (Network Graph)**
 * Rightclick project (e.g. HardwareTest) -> Team -> Comit
 * Window (Git Staging) appears with: Unstaged Changes; Staged Changes; Commit Massage
 * Option Author and Comitter should be filled with ID
-** Commit: Local comited to Software
-** Commit and Published: Will appear in GitHub as well  
+1. Commit: Local comited to Software (Changes will be considered by option: Restore from local history)
+2. Commit and Published: Will appear in GitHub as well  
+* Personal branch will be merged with master branch at after pull request (Done with rightclick -> Team -> Merge). 
+* To cross check if it can be merged or has to be modifed get latest masterbranch by rightclick -> Team -> Switch to -> master and synchrnise by rightclick -> Team -> Synchronize Workspace
 
  
