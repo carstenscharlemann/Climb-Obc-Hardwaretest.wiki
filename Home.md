@@ -6,4 +6,4 @@ Hardware to be used with this github:
 
 Devloper HowTos:
 - [Get started with MCUX](https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/wiki/Get-started-with-MCUX)
-- [Author/Committer & GIT-User/Pwd]
+- [Author/Committer & GIT-User/Pwd](https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/wiki/Author-Committer-&-GIT-User-Pwd-Secure-Store)
