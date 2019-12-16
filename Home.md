@@ -7,4 +7,4 @@ Hardware to be used with this github:
 Devloper HowTos:
 - [Get started with MCUX](https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/wiki/Get-started-with-MCUX)
 - [Author/Committer & GIT-User/Pwd](https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/wiki/Author-Committer-&-GIT-User-Pwd-Secure-Store)
-- [How to Upload Screenshots to Wiki Pages](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki#the-other-way)
+- [How to Upload Screenshots to Wiki Pages (external link thx. to RWTH-EBC)](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki#the-other-way)
