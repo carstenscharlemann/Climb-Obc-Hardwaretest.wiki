@@ -6,7 +6,7 @@ The first time you access git you get asked a Username/password pair, and if I r
 
 Windows-Preferences / General-Security-Secure Storage : 
 
-![ss1](xxsxs)
+![EclipseSecureStorage](https://user-images.githubusercontent.com/16986510/70934586-82a2f400-203e-11ea-8002-e3dbb8de1902.png)
 
 * The username and the email adress which is shown as comitter in github is a hole different story.
 
@@ -14,4 +14,4 @@ The values are shown in the commit dialog as field "Author:" & "Committer:" in t
 
 Windows-Preferences / Team-Git-Configuration / User Settings Folder : 
 
-![ss2](gf)
+![GitUserEmail](https://user-images.githubusercontent.com/16986510/70934773-f8a75b00-203e-11ea-953f-fe6f0acd9a66.png)
