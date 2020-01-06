@@ -6,7 +6,7 @@ Hardware to be used with this github:
 
 How to use this Software
 - [Flash image to OBC](https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/wiki/Flash-image-to-OBC)
-- [Use the Command Line Interface (CLI)]()
+- [Use the Command Line Interface (CLI)](https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/wiki/Use-the-Command-Line-Interface-(CLI))
 
 Devloper HowTos:
 - [Get started with MCUX](https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/wiki/Get-started-with-MCUX)
