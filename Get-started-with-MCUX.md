@@ -31,4 +31,12 @@ A commented code of the general structure can be found under src -> mod -> thr -
 * Personal branch will be merged with master branch at after pull request (Done with rightclick -> Team -> Merge). 
 * To cross check if it can be merged or has to be modifed get latest masterbranch by rightclick -> Team -> Switch to -> master and synchrnise by rightclick -> Team -> Synchronize Workspace
 
- 
+**Get newest verion of SW**
+* Find out status of your local SW: 
+** Rightclick project (e.g. HardwareTest) -> Team -> Show in Repository View
+** Find structure at Branches with Local and Remote Tracking
+** Alternativ see new SW: Rightclick project (e.g. HardwareTest) -> Team -> Fetch from upstream
+* Select SW version and get it local: 
+** Rightclick project (e.g. HardwareTest) -> Team -> Merge
+** Select from Remote Tracking SW version and merge
+** Dissolve possible conficts (select on version and stage it. e.g. drag and drop to list in bottom part of window similar to commits)
