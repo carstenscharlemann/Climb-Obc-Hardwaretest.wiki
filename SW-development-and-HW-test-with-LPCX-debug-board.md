@@ -1,2 +1,1 @@
 ** Required hardware components **
-* 
