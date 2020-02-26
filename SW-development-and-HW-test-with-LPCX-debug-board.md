@@ -1,4 +1,6 @@
 **Objective**
+* Use LPCX board to implement minor SW changes and verify them by connecting the board via UART interfaces to a PC
+* Prepare LPCX board to be capable for SW development for the OBC (by connecting sub systems e.g. stacie or thruster to the UART instead of the PC)
 
 **Required hardware components**
 * Debug board [LPCX-1769](https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/wiki/Developer-Board-LPCXpresso1769-CD-aka-OM13085)
@@ -34,9 +36,9 @@
   * By reading the UART with hterm, the Sended commands will appear
 * Next step is to implement functions. Those functions can be called via the send line in HTerm and will return values e.g. clock. 
   * [More information] (https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/wiki/Use-the-Command-Line-Interface-(CLI))
-  * Corresponding SW in cli
+  * Corresponding SW in cli.c and 
 * Usfull MCUX features: 
   * Mark parameter, function, etc. Press F3 to jump to other places where it is used
   * Help option at pre defined functions (e.g. Chip_UART_XXX). Place Curser at position and press stg - space to find out all options, which start with a similar name (in front of curser)
-
+  * Impelment break points by simply clicking into the left bar behind the source code
 
