@@ -33,10 +33,10 @@ A commented code of the general structure can be found under src -> mod -> thr -
 
 **Get newest verion of SW**
 * Find out status of your local SW: 
-** Rightclick project (e.g. HardwareTest) -> Team -> Show in Repository View
-** Find structure at Branches with Local and Remote Tracking
-** Alternativ see new SW: Rightclick project (e.g. HardwareTest) -> Team -> Fetch from upstream
+* * Rightclick project (e.g. HardwareTest) -> Team -> Show in Repository View
+* * Find structure at Branches with Local and Remote Tracking
+* * Alternativ see new SW: Rightclick project (e.g. HardwareTest) -> Team -> Fetch from upstream
 * Select SW version and get it local: 
-** Rightclick project (e.g. HardwareTest) -> Team -> Merge
-** Select from Remote Tracking SW version and merge
-** Dissolve possible conficts (select on version and stage it. e.g. drag and drop to list in bottom part of window similar to commits)
+* * Rightclick project (e.g. HardwareTest) -> Team -> Merge
+* * Select from Remote Tracking SW version and merge
+* * Dissolve possible conficts (select on version and stage it. e.g. drag and drop to list in bottom part of window similar to commits)
