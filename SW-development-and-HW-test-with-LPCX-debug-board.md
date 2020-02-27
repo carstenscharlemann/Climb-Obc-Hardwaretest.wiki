@@ -1,6 +1,6 @@
 **Objective**
 * Use LPCX board to implement minor SW changes and verify them by connecting the board via UART interfaces to a PC
-* Prepare LPCX board to be capable for SW development for the OBC (by connecting sub systems e.g. stacie or thruster to the UART instead of the PC)
+* Prepare LPCX board to be capable for SW development for the OBC (by connecting sub systems e.g. stacie or thruster to the UART and replace OBC by combination of LPCX and PC)
 
 **Required hardware components**
 * Debug board [LPCX-1769](https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/wiki/Developer-Board-LPCXpresso1769-CD-aka-OM13085)
@@ -18,7 +18,7 @@
 * Build project (Project -> Build all) connect debugger board and flash it (Debug your project -> Debug) and start SW with resume
 * Use output of debugger board: 
   * Find out [pin assignment](https://www.embeddedartists.com/wp-content/uploads/2018/06/LPCXpresso1769_CD_revD1.pdf). First on sheet 2/5 identify available pins (e.g. for UART connection those with TXD3/RXD3 functionality -> Pin 0 2, Pin 0 3, etc.). Note position of TXD3 in stated sequence. Second find pin position on board on sheet 4/5 (e.g. for UART connection Pin 0 2 -> J2-21, etc)
-  * Solder identified pins to cable and cable to pin-header (e.g. though plug-in board)
+  * Solder identified pins to cable and cable to pin-header (e.g. though plug-in board). Pin assignment is printed on FTDI breakout and can be found [here] (https://cdn.sparkfun.com/datasheets/BreakoutBoards/FTDI%20Basic-v22-3.3V.pdf)
 * Modify software to use pin see Software part
 * Connect breakout board to pin-hearder on the one side and to the PC on the other
 * Identify COM with HTerm and run HTerm to verify communication through interface
