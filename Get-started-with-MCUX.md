@@ -20,7 +20,7 @@ More information at https://github.com/carstenscharlemann/Climb-Obc-Sandbox/blob
 A commented code of the general structure can be found under src -> mod -> thr -> thruster.c and thruster.h
 * e.g. include code from outside with <> and self written code with "" and global varibels with relative paths
 * e.g. Put functions to be used published by other codes into .h file (to be included...)
-* Switch boards by in and outcommanding Variables in Global Header File (LPCX [debug board] OBC [OBC board])
+* Switch boards by in and outcommanding Variables in Global Header File (LPCX [debug board] OBC [OBC board]): "globals.h"
 
 **Create personal branch (Network Graph)**
 * Rightclick project (e.g. HardwareTest) -> Team -> Comit
