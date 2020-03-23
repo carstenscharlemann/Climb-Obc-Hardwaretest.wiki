@@ -6,6 +6,7 @@
 * Debug board [LPCX-1769](https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/wiki/Developer-Board-LPCXpresso1769-CD-aka-OM13085)
 * A basic breakout board for the FTDI FT232RL USB to serial IC e.g. (available @ FHWN) [SparkFun-DEV09873](https://www.sparkfun.com/products/9873) or any other USB to RS232 adapters.
 * Basic hardware. In particular: cable, pin-hearder, soldering station, plug-in board
+* Debug: In case board is not visible by PC -> test USB cable. Or edit fimrware if not visible by MCUX ([see Issue](https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/issues/4). In short: shorten jumper 4 - connect - open in explorere - replace firmware - disconnect - remove jumper.
 
 **Required software components**
 * [MCUX-SW](https://github.com/carstenscharlemann/Climb-Obc-Hardwaretest/wiki/Get-started-with-MCUX)
