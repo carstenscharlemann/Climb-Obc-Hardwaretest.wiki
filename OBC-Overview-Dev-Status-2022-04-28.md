@@ -1,6 +1,7 @@
 ## Agenda
 * Morning (3h)
   * Intro
+    * Roles & My Role in CLIMB
   * Embedded Software Development gen.
     * [Bare Metal vs. (RT)OS](https://www.nabto.com/bare-metal-vs-rtos-vs-os/) 
     * Cooperative Multitasking
