@@ -1,0 +1,17 @@
+## Agenda
+* Morning (3h)
+  * Intro
+  * Embedded Software Development gen.
+    * Cooperative Multitasking
+    * Timings und IRQs
+  * OBC Hardware
+  * OBC Software Architecture
+  * "github way" of Development
+  * NXP IDE
+  * Debugging with Hardware
+
+  * Open Discussion Q&A
+
+* Afternoon (?)
+  * Hands On Labor 
+  * Debugging with Oszi
