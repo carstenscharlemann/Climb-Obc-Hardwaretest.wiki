@@ -10,6 +10,7 @@
   * OBC Hardware
   * OBC Software Architecture
   * "github way" of Development
+  * UART / I2C / SPI Overview
   * NXP IDE
   * Debugging with Hardware
 
