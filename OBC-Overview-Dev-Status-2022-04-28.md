@@ -2,7 +2,8 @@
 * Morning (3h)
   * Intro
     * Roles & My Role in CLIMB
-  * Embedded Software Development gen.
+  * Embedded Software Development (aka IoT) gen.
+    * CPU vs Controller vs SoC
     * [Bare Metal vs. (RT)OS](https://www.nabto.com/bare-metal-vs-rtos-vs-os/) 
     * Cooperative Multitasking
     * Timings und IRQs
